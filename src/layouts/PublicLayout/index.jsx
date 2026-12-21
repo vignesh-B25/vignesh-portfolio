@@ -5,7 +5,7 @@ import Container from '../../components/shared/Container'
 import ProfileCard from '../../components/ProfileCard'
 import SectionCard from '../../components/SectionCard'
 
-const PublicLayout = ({ children }) => {
+const PublicLayout = () => {
     return (
         <main>
             <Container className={`h-screen bg-canvas text-t_primary flex justify-center items-center p-16 `}>
